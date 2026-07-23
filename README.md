@@ -61,6 +61,10 @@ Tableau Dashboard:
 View the interactive dashboard here:
 https://public.tableau.com/app/profile/disha.rana4981/viz/Hotel_Booking_Analysis_17846423029420/HotelBookingAnalysisDashboard
 
+## Interactive Tableau Dashboard
+
+[![Dashboard Preview](images/dashboard.png)](https://public.tableau.com/views/Hotel_Booking_Analysis_17846423029420/HotelBookingAnalysisDashboard)
+
 Skills Demonstrated:
 Data Cleaning
 Data Analysis
